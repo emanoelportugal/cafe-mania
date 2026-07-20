@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 27
+  productGUID: 3f411b86c8104f949ad4aaebfca38860
+  companyName: Cafe Game
+  productName: Cafe Management Boilerplate
+  defaultScreenWidth: 1280
+  defaultScreenHeight: 720
+  runInBackground: 1
+  resizableWindow: 1
+  activeInputHandler: 1
+  applicationIdentifier:
+    Standalone: com.cafegame.managementboilerplate
+  allowUnsafeCode: 0

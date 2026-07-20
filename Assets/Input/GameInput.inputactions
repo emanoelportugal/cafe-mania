@@ -1,0 +1,18 @@
+{
+  "name": "GameInput",
+  "maps": [{
+    "name": "Gameplay",
+    "id": "bc88ac5e-a212-47e6-a3a4-041120a153ec",
+    "actions": [
+      {"name":"Point","type":"PassThrough","id":"6482d542-8147-40e8-9825-76308fd57b93","expectedControlType":"Vector2"},
+      {"name":"Select","type":"Button","id":"b13a2a40-c293-4764-b5f0-2d786c12366f","expectedControlType":"Button"},
+      {"name":"Pause","type":"Button","id":"5a304d34-8f72-4c35-9731-93a827602a5a","expectedControlType":"Button"}
+    ],
+    "bindings": [
+      {"id":"0743130a-a849-41c0-81a6-5a8dca99c080","path":"<Pointer>/position","action":"Point"},
+      {"id":"35cc0c40-ae6c-43ef-bc66-a6357ce39b12","path":"<Mouse>/leftButton","action":"Select"},
+      {"id":"22ce1e1a-4be4-469d-abd5-008c0047478f","path":"<Keyboard>/escape","action":"Pause"}
+    ]
+  }],
+  "controlSchemes": []
+}
